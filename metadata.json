@@ -1,0 +1,6 @@
+{
+  "name": "Chess.uz",
+  "description": "O'zbek tilidagi shaxmat ilovasi — botga qarshi o'yin, ikki kishilik rejim, taktik masalalar va partiyalar tarixi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
